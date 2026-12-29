@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" role="img" aria-labelledby="t" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">Máquina atacante simula ataques no alvo Linux; os logs vão para o Wazuh e as métricas para o Zabbix, exibidas no Grafana</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker></defs>
+<rect width="1000" height="230" rx="10" fill="#0d1117"/>
+<g fill="none" stroke="#8b949e" stroke-width="1.5">
+<path d="M180 115H288" marker-end="url(#a)"/>
+<path d="M440 105H460Q470 105 470 95V70Q470 60 480 60H548" marker-end="url(#a)"/>
+<path d="M440 125H460Q470 125 470 135V160Q470 170 480 170H548" marker-end="url(#a)"/>
+<path d="M700 170H818" marker-end="url(#a)"/>
+</g>
+<g fill="#161b22" stroke="#6e7681" stroke-width="1.5">
+<rect x="30" y="85" width="150" height="60" rx="6"/>
+<rect x="290" y="85" width="150" height="60" rx="6"/>
+<rect x="550" y="30" width="150" height="60" rx="6"/>
+<rect x="550" y="140" width="150" height="60" rx="6"/>
+<rect x="820" y="140" width="150" height="60" rx="6"/>
+</g>
+<g fill="#e6edf3" font-size="16" text-anchor="middle">
+<text x="105" y="110.5">Máquina</text>
+<text x="105" y="130.5">atacante</text>
+<text x="365" y="120.5">Alvo Linux</text>
+<text x="625" y="65.5">Wazuh</text>
+<text x="625" y="175.5">Zabbix</text>
+<text x="895" y="175.5">Grafana</text>
+</g>
+<g fill="#b1bac4" font-size="14" text-anchor="middle">
+<text x="234" y="106">simulação</text>
+<text x="512" y="51">logs</text>
+<text x="510" y="190">métricas</text>
+<text x="759" y="161">dashboards</text>
+</g>
+</svg>
